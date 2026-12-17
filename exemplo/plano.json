@@ -1,0 +1,7 @@
+{
+  "currentMinutes": 10,
+  "goalMinutes": 30,
+  "weeks": 12,
+  "daysPerWeek": 5,
+  "intensity": "moderate"
+}
